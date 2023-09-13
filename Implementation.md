@@ -1,9 +1,9 @@
-## Hardware
+## Implementation
 
 1. FPGA Development Board
 
 * Board Name: Altera DE2-115
-* Description: [Insert brief description of the development board you're using]
+* Description: []
 
 2. Software Tools
 
@@ -13,17 +13,47 @@
 
 3. User Defined Libraries and Modules
 
-two_input_checker Module
-Description: [Brief description of the two_input_checker module]
-Functionality: [Describe what the module does]
-Inputs: [List of input ports and their purposes]
-Outputs: [List of output ports and their purposes]
+logical_tester Module
 
-ic_tester Module
-Description: [Brief description of the ic_tester module]
-Functionality: [Describe what the module does]
-Inputs: [List of input ports and their purposes]
-Outputs: [List of output ports and their purposes]
+* Description: []
+* Functionality: []
+* Inputs: []
+* Outputs: []
+
+two_input_checker Module
+
+* Description: []
+* Functionality: []
+* Inputs: []
+* Outputs: []
+
+three_input_checker Module
+
+* Description: []
+* Functionality: []
+* Inputs: []
+* Outputs: []
+
+four_input_checker Module
+
+* Description: []
+* Functionality: []
+* Inputs: []
+* Outputs: []
+
+eight_input_checker Module
+
+* Description: []
+* Functionality: []
+* Inputs: []
+* Outputs: []
+
+not_gate_checker Module
+
+* Description: []
+* Functionality: []
+* Inputs: []
+* Outputs: []
 
 ## Additional Technologies
 
